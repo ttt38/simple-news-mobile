@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="com.codeverse.userSettings.MarscodeWorkspaceAppSettingsState">
+<<<<<<< HEAD
     <option name="chatAppRouterInfo" value="builder/692a9a9810508f7ba6d978e2" />
+=======
+    <option name="chatAppRouterInfo" value="builder/692e832f33b9f4043017dc24" />
+>>>>>>> c491d68aff50c3d2e5f55c1a17c63a74873de177
     <option name="progress" value="1.0" />
   </component>
 </project>
