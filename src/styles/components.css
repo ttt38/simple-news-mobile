@@ -1,0 +1,113 @@
+/* PostItem组件样式 */
+.post-item {
+    margin-bottom: 12px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.author-name {
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.post-time {
+    font-size: 12px;
+    color: #999;
+}
+
+.post-content-preview {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.post-images-preview {
+    display: flex;
+    margin-top: 8px;
+    align-items: flex-start;
+}
+
+.image-count {
+    width: 100px;
+    height: 100px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+/* Login和Register页面样式 */
+.login-container,
+.register-container {
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-container h2,
+.register-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.link-area {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Home页面样式 */
+.home-container {
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+/* Detail页面样式 */
+.detail-container {
+    padding: 16px;
+    line-height: 1.6;
+}
+
+.post-header {
+    margin-bottom: 16px;
+}
+
+.post-header .author {
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.post-header .time {
+    font-size: 12px;
+    color: #999;
+}
+
+.post-content {
+    margin-bottom: 16px;
+}
+
+.post-images img {
+    max-width: 100%;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+/* Publish页面样式 */
+.publish-container {
+    padding: 16px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.publish-container .am-textarea-control textarea {
+    min-height: 120px;
+}
+
+.publish-container .am-button {
+    margin-top: 20px;
+}
